@@ -1,13 +1,13 @@
 <div align="center">
-  <img src="./assets/miku-banner.svg" alt="triggered02 — Code, create, repeat. Hatsune Miku inspired banner." width="100%" />
+  <img src="./assets/teto-banner.svg" alt="triggered02 — Code, create, repeat. Kasane Teto themed banner with Teto eating bread." width="100%" />
 </div>
 
 <div align="center">
   <a href="https://github.com/triggered02?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE_MY_WORK-0D181C?style=for-the-badge&logo=github&logoColor=39C5BB" alt="Explore my work" />
+    <img src="https://img.shields.io/badge/EXPLORE_MY_WORK-1A1014?style=for-the-badge&logo=github&logoColor=ED4B62" alt="Explore my work" />
   </a>
-  <img src="https://img.shields.io/badge/PLAYLIST-VOCALOID_ON_REPEAT-FF5C8A?style=for-the-badge&labelColor=0D181C" alt="Playlist: Vocaloid on repeat" />
-  <img src="https://komarev.com/ghpvc/?username=triggered02&label=PROFILE+LISTENS&color=39c5bb&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/badge/PLAYLIST-TETO_ON_REPEAT-ED4B62?style=for-the-badge&labelColor=1A1014" alt="Playlist: Kasane Teto on repeat" />
+  <img src="https://komarev.com/ghpvc/?username=triggered02&label=PROFILE+LISTENS&color=ed4b62&style=for-the-badge" alt="Profile views" />
 </div>
 
 <br />
@@ -19,7 +19,7 @@ Hey, I'm **triggered02** — I like turning random ideas into useful tools, poli
 - **Minecraft:** server utilities, administration tools, and community projects.
 - **Desktop + mobile:** companion apps that make controlling a PC feel effortless.
 - **Web:** interactive dashboards and playful experiments.
-- **Permanent soundtrack:** Hatsune Miku, obviously. **♪**
+- **Permanent soundtrack:** Kasane Teto, obviously. **♪**
 
 ## 02 // FEATURED SETLIST
 
@@ -38,15 +38,15 @@ Hey, I'm **triggered02** — I like turning random ideas into useful tools, poli
 ## 04 // GITHUB FREQUENCY
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=triggered02&show_icons=true&hide_border=false&border_color=264247&bg_color=0B161A&title_color=39C5BB&text_color=B5C9C9&icon_color=FF5C8A&ring_color=39C5BB&rank_icon=github" alt="triggered02's GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=triggered02&layout=compact&hide_border=false&border_color=264247&bg_color=0B161A&title_color=39C5BB&text_color=B5C9C9&langs_count=6" alt="triggered02's most used languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=triggered02&show_icons=true&hide_border=false&border_color=51313A&bg_color=1A1014&title_color=ED4B62&text_color=D6B9BE&icon_color=F5B84C&ring_color=ED4B62&rank_icon=github" alt="triggered02's GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=triggered02&layout=compact&hide_border=false&border_color=51313A&bg_color=1A1014&title_color=ED4B62&text_color=D6B9BE&langs_count=6" alt="triggered02's most used languages" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://img.shields.io/badge/39-MUSIC_ON-39C5BB?style=flat-square&labelColor=0D181C" alt="39 — Music on" />
-  <img src="https://img.shields.io/badge/SIGNAL-CONNECTED-FF5C8A?style=flat-square&labelColor=0D181C" alt="Signal connected" />
+  <img src="https://img.shields.io/badge/0401-TETO_MODE-ED4B62?style=flat-square&labelColor=1A1014" alt="0401 — Teto mode" />
+  <img src="https://img.shields.io/badge/STATUS-EATING_BREAD-F5B84C?style=flat-square&labelColor=1A1014" alt="Status: eating bread" />
   <br /><br />
   <b>Thanks for dropping by. Keep creating cool things.</b> ♪
 </div>
