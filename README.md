@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/teto-banner.svg" alt="triggered02 — Code, create, repeat. Kasane Teto themed banner with Teto eating bread." width="100%" />
+  <img src="./assets/teto-banner.svg?v=2" alt="triggered02 — Code, create, repeat. Kasane Teto themed banner with Teto eating bread." width="100%" />
 </div>
 
 <div align="center">

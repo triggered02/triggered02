@@ -50,8 +50,8 @@
       <text x="58" y="166" fill="#fff4f1" font-size="74" font-weight="800" letter-spacing="-2.5">triggered<tspan fill="#ed4b62">02</tspan></text>
       <text x="63" y="207" fill="#d6b9be" font-family="Consolas, monospace" font-size="19" letter-spacing="4.4">CODE · CREATE · REPEAT</text>
       <rect x="63" y="231" width="524" height="2" rx="1" fill="url(#line)"/>
-      <text x="63" y="270" fill="#f0dfe0" font-size="19">Building useful tools, playful interfaces,</text>
-      <text x="63" y="298" fill="#f0dfe0" font-size="19">and taking very important bread breaks.</text>
+      <text x="63" y="270" fill="#f0dfe0" font-size="19">Building stuff, breaking it,</text>
+      <text x="63" y="298" fill="#f0dfe0" font-size="19">and calling it an experience.</text>
       <g transform="translate(63 325)" font-family="Consolas, monospace" font-size="11" letter-spacing="1.2">
         <rect width="158" height="29" rx="6" fill="#211219" stroke="#56313b"/>
         <text x="14" y="19" fill="#bfa2a8">MINECRAFT TOOLS</text>
