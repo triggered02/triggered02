@@ -27,7 +27,7 @@ Hey, I'm **triggered02** — I like turning random ideas into useful tools, poli
 | :--- | :--- | :--- |
 | [**DeskDeck**](https://github.com/triggered02/deskdeck102) | Turns a Linux phone into a USB-connected PC control deck, with media controls, macros, notifications, and Discord integration. | `Python` `PySide6` `WebSockets` |
 | [**UtilityStone Reloaded**](https://github.com/triggered02/UtilityStone-reloaded) | An essentials-style utility toolkit and UI suite for Endstone-powered Minecraft Bedrock servers. | `Python` `Endstone` |
-| [**Tokyo Night Smart Deck**](https://github.com/triggered02/trig-deck) | A glassmorphism dashboard for PC stats, media controls, app shortcuts, and audio switching from a phone. | `Python` `Flask` `Socket.IO` |
+| [**Neko for Samsung Tizen**](https://github.com/triggered02/neko-tizen) | An unofficial 10-foot anime catalogue for Samsung Tizen TVs, with remote navigation, HLS playback, subtitles, and resume support. | `JavaScript` `Tizen` `HLS.js` |
 
 ## 03 // TOOLBOX
 
